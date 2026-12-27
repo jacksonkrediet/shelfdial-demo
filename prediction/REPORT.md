@@ -168,4 +168,12 @@ All 11 leakage tests passed before the final run (`Ran 11 tests ... OK`); see ab
 .venv/Scripts/python.exe run.py reproduce
 ```
 
+That needs identical files, so tiny rounding differences make it fail on some computers, such as Linux. This rebuilds the same 36 files and compares the values instead: within 1e-9 in the JSON files and 1e-6 in `final.npz`, with everything else exact.
+
+```
+.venv/Scripts/python.exe check_reproduction.py
+```
+
+**Reviewed by Ellis on Linux, December 26, 2026:** one field, `predictions_sha256`, is exempt from the exact match, as Jackson approved on December 26, 2026. It covers a forecast file's bytes, which record the operating system. The output says how many differ, why, and which original forecast files were available to check.
+
 Tests: `.venv/Scripts/python.exe -m unittest discover -s tests -v`

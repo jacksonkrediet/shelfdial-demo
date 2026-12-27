@@ -4,7 +4,7 @@ A shopper needs bread for dinner. If they arrive at 4 PM, how likely are they to
 
 ![ShelfDial showing an 86% chance of finding bread at 4 PM and a drop to 75% by 9 PM](docs/shelfdial.png)
 
-Live link: coming at launch
+**[Open the live demo](https://shelfdial.jacksonkrediet.com)**
 
 This historical demo uses 2024 records from grocery delivery warehouses in China. The foods and stores are examples. ShelfDial cannot check live inventory.
 
@@ -38,6 +38,7 @@ One week in one summer doesn't show how it would do today, in other seasons or i
 
 ## Project notes
 
+- [Case study](docs/case-study.md)
 - [Original build brief](docs/build-brief.md)
 - [What shoppers told us](docs/shopper-results.md)
 - [What was cut](docs/what-was-cut.md)
@@ -57,6 +58,8 @@ One week in one summer doesn't show how it would do today, in other seasons or i
 | `prediction/` | Forecast code, tests and saved results |
 
 The app tests use the included reference pictures, testing-page layout and lighting settings. The separate Python tests need the environment and training data described in the [data handoff](prediction/handoff/HANDOFF.md). Run `python -m unittest discover -s tests` from the `prediction/` directory with that environment active. The files listed in `prediction/FREEZE.json` must stay unchanged.
+
+On Linux, `test_file_is_current` fails. The saved fingerprint of the training history was made on Windows, and the rebuilt file records the operating system even when the data is identical. To check the saved results on any computer, run `python check_reproduction.py` from `prediction/`. It compares the values and allows tiny rounding differences.
 
 ## Licenses
 
