@@ -1,0 +1,251 @@
+@font-face {
+  font-family: Newsreader;
+  src: url(../fonts/newsreader-latin.woff2);
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Instrument;
+  src: url(../fonts/instrument-sans-latin.woff2);
+  font-weight: 400 700;
+  font-display: swap;
+}
+* { box-sizing: border-box; margin: 0; padding: 0 }
+body { background: #e9d6bb; color: #0b1f3a; font: 400 18px/1.5 Instrument, sans-serif }
+main {
+  max-width: 1600px;
+  margin: auto;
+  container-type: inline-size;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+header {
+  display: flex;
+  align-items: center;
+  padding: 2cqw 4.5%;
+  gap: 2cqw;
+}
+header img { height: max(26px, 2.25cqw) }
+header p { font-size: clamp(12px, 1cqw, 14px); line-height: 1.32 }
+#items {
+  min-height: 44px;
+  display: flex;
+  gap: 2.125cqw;
+  order: 1;
+  margin-left: auto;
+  overflow-x: auto;
+  scrollbar-width: none;
+  font-size: clamp(15px, 1.2cqw, 17px);
+}
+button {
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  min-height: 44px;
+}
+button[aria-pressed=true] { font-weight: 600; text-decoration: underline 2px; text-underline-offset: 7px }
+#items button, .chart, #hour, .controls label, #store, a {
+  -webkit-tap-highlight-color: transparent;
+}
+[data-pointer] :is(#items button, .chart, #hour, .store, #store, a) {
+  outline: none;
+}
+button:focus-visible, .store:has(:focus-visible), .chart:has(:focus-visible) {
+  outline: 2px solid;
+  outline-offset: -2px;
+}
+.answer { margin: max(12px, 1.125cqw) 4.5% 0 }
+h1, .number, #rating, #points b {
+  font: 400 2.75cqw/1.08 Newsreader, serif;
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -.02em;
+}
+u { text-underline-offset: .22em; text-decoration-thickness: 1.25px; white-space: nowrap }
+.number {
+  margin: 2.9cqw 0 1.5cqw -.04em;
+  font-size: 19.375cqw;
+  font-weight: 300;
+  font-feature-settings: "lnum";
+  letter-spacing: -.045em;
+  line-height: .8;
+}
+.number span + span { font-size: .5em; vertical-align: .52em; margin-left: .06em }
+#rating { font-size: 3.625cqw; min-height: 1.08em }
+#fact { font-size: max(16px, 1.375cqw); margin-top: .75cqw; min-height: 1.5em }
+picture {
+  position: absolute;
+  z-index: -1;
+  width: 85%;
+  left: 24.6875%;
+  top: 1.375cqw;
+}
+picture img:not([hidden]) { display: block; width: 100% }
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1.75cqw;
+  margin: 3.75cqw 4.5% 0;
+  font-size: max(16px, 1.1875cqw);
+}
+label:first-child { font-weight: 600 }
+.store { position: relative; line-height: 44px; white-space: nowrap }
+.store::after { content: ' ▼'; font-size: .67em }
+select { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; font: inherit }
+.chart { margin: 10px 2.25% 2px; height: 170px; position: relative; pointer-events: none }
+svg, #points, #hour { position: absolute; inset: 0; width: 100%; height: 100% }
+polyline { fill: none; stroke: currentColor; stroke-width: 2.5; vector-effect: non-scaling-stroke }
+polyline:first-child { opacity: .3; stroke-width: 1.5 }
+#points { display: grid; grid-template-columns: repeat(15, 1fr); font-size: 17px }
+#points div { position: relative; text-align: center }
+#points i, #points b, #points span {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+#points i {
+  top: var(--y);
+  transform: translate(-50%, -50%);
+  background: currentColor;
+  width: 9px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+#points b { top: calc(var(--y) - 42px); font-size: 21px }
+#points span { bottom: -1px }
+.past i { opacity: .4 }
+.past span { opacity: .8 }
+.selected { font-weight: 600 }
+#points .selected i { width: 29px; background: #ffd21f; border: 3px solid }
+#points .selected b { font-size: 32px; font-weight: 600; top: calc(var(--y) - 50px) }
+.selected::before {
+  content: '';
+  position: absolute;
+  top: var(--y);
+  bottom: 28px;
+  border-left: 1.5px solid;
+}
+#hour { appearance: none; opacity: 0; cursor: pointer; pointer-events: auto; touch-action: pan-y }
+#hour::-webkit-slider-thumb { appearance: none; width: calc(100% / 15); height: 100% }
+#hour::-moz-range-thumb { width: calc(100% / 15); height: 100% }
+
+@media (min-width: 761px) and (max-width: 1159px) {
+  header { flex-wrap: wrap; row-gap: 0 }
+  header p { flex: 1 }
+  #items { width: 100%; justify-content: space-between }
+  picture { top: 65px }
+  .controls { margin-top: 5cqw }
+}
+@media (max-width: 760px) {
+  main { max-width: 480px; --side: 5.64cqw }
+  header { display: block; padding: 16px 0 0 var(--side) }
+  header img { display: block }
+  #items { gap: 22px; font-size: 16px; padding-right: var(--side) }
+  header p { margin-right: var(--side); font-size: 12.5px }
+  .answer { margin: 7px var(--side) 0 }
+  h1 { font-size: 6.66cqw; text-wrap: balance }
+  .number { font-size: 28.2cqw; margin: 16px 0 7px -6px }
+  #rating { font-size: 29px }
+  #fact { margin-top: 1px }
+  picture { position: relative; display: block; width: 90.25%; left: 0; top: 0; height: 51cqw; margin: 0 auto }
+  picture img { position: absolute; bottom: 0 }
+  picture img[data-name^="loaf-"] { top: -30cqw; bottom: auto }
+  picture img[data-name="strawberries"] { width: 142%; left: -12%; bottom: -8cqw }
+  section:has(#food[data-wide-time]) h1 { font-size: 6.25cqw }
+  section:has(#food[data-long]) h1 { font-size: 5.48cqw }
+  .controls { flex-wrap: wrap; row-gap: 0; margin: 0 var(--side); justify-content: space-between; font-size: min(15px, 3.85cqw) }
+  .controls small { width: 100%; text-align: right; margin-top: -10px; font-size: 12px }
+  .chart { height: 112px; margin: -8px 2.05% 26px }
+  #points { font-size: 14px }
+  #points i { width: 7px }
+  #points .selected i { width: 25px }
+  #points .selected b { font-size: 26px; top: calc(var(--y) - 38px) }
+  #points b { font-size: 18px; top: calc(var(--y) - 30px) }
+  #points div:first-child :is(b, span) { left: 3px; transform: none }
+  #points div:last-child :is(b, span) { left: auto; right: 3px; transform: none }
+}
+
+
+a { color: inherit; text-underline-offset: .22em }
+a:focus-visible { outline: 2px solid; outline-offset: 3px }
+small { font-size: 15px }
+.evidence, footer, .testing section {
+  border-top: 1px solid;
+  margin: 0 4.5%;
+  padding: 44px 0 56px;
+}
+.evidence { margin-top: 44px }
+h2, .figure, tbody {
+  font: 400 44px/1.08 Newsreader, serif;
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -.02em;
+}
+.columns, .testing section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5cqw;
+}
+.columns { margin-top: 34px; font-size: clamp(17px, 1.3cqw, 20px) }
+.columns a { white-space: nowrap; font-weight: 600 }
+.figure, #days { height: 52px; margin-bottom: 22px }
+.figure { font-size: 64px; line-height: 52px }
+#days { display: grid; grid-template-columns: repeat(7, 20px); gap: 8px }
+#days i { border: 2px solid; aspect-ratio: 1; border-radius: 50% }
+.filled { background: currentColor }
+footer { padding: 24px 0 40px; font-size: 16px }
+.testing header { justify-content: space-between }
+.testing h1 { margin: 10px 4.5% 28px; font-size: clamp(36px, 4cqw, 60px) }
+.testing section { grid-template-columns: 22.5% 1fr 1fr; gap: 4cqw; padding: 36px 0 48px; font-size: 17px }
+.testing h2 { font-size: 36px }
+.testing p + p { margin-top: 14px }
+table { width: 100%; border-collapse: collapse; margin-top: 24px }
+th, td { text-align: left; font-weight: 400; padding: 13px 4px 13px 0 }
+thead { font-size: 15px }
+tbody { font-size: 30px }
+tbody tr { border-top: 1px solid #0b1f3a55 }
+
+@media (min-width: 761px) {
+  header p { white-space: nowrap }
+  #items { flex-shrink: 0 }
+  .answer { width: fit-content }
+  picture:has([data-name="oat-milk"]), picture:has([data-name="coffee"]) {
+    width: 72%; left: 32%; top: 5cqw;
+  }
+  picture:has([data-name="oat-milk"]) { left: 35% }
+  picture:has([data-name="strawberries"]) { width: 90%; left: 20%; top: 5cqw }
+  picture:has([data-name="spinach"]) { width: 82%; left: 24%; top: 6cqw }
+  picture:has([data-name="roast-chicken"]) { width: 81%; left: 25%; top: 3cqw }
+  .controls small { font-size: clamp(12px, 1cqw, 15px) }
+}
+@media (min-width: 761px) and (max-width: 1159px) {
+  picture { margin-top: 45px }
+  picture:has([data-name^="loaf"]) { margin-top: 0 }
+}
+@media (max-width: 980px) {
+  .testing section { grid-template-columns: 1fr 1fr }
+  .testing h2 { grid-column: 1 / -1 }
+}
+@media (max-width: 760px) {
+  .evidence, footer, .testing section { margin: 0 var(--side); padding: 28px 0 30px }
+  .columns, .testing section { grid-template-columns: 1fr; gap: 28px }
+  .columns { margin-top: 22px }
+  h2, .testing h2 { font-size: 32px }
+  .figure, #days { margin-bottom: 12px }
+  .figure { font-size: 52px; height: 46px; line-height: 46px }
+  footer { font-size: 15px }
+  .testing header { display: flex; padding-right: var(--side); font-size: 14px }
+  tbody th { padding-right: 18px }
+  tbody { font-size: clamp(24px, 7.5cqw, 30px) }
+  .testing h1 { margin: 32px var(--side) 20px }
+  picture img:is([data-name="spinach"], [data-name="roast-chicken"]) {
+    width: 126%; left: -4%; bottom: -6cqw;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  picture img { transition: scale .25s ease }
+  picture img:hover { scale: 1.03 }
+}

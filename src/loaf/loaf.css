@@ -1,0 +1,36 @@
+/* The live loaf fills exactly the still's box. These sizes repeat the picture rules in css/styles.css. */
+.loaf {
+  position: absolute;
+  z-index: -1;
+  width: 85%;
+  left: 24.6875%;
+  top: 1.375cqw;
+  aspect-ratio: 16 / 9;
+}
+.loaf:not(.on) { visibility: hidden }
+.loaf canvas { display: block; width: 100%; height: 100% }
+.grip {
+  position: absolute;
+  inset: 14% 19.5% 16% 24.5%;
+  border-radius: 24px;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.grip:active { cursor: grabbing }
+.grip:focus-visible { outline: 2px solid }
+[data-pointer] .grip { outline: none }
+.loaf p {
+  position: absolute;
+  right: 16.7%;
+  top: 84.5%;
+  font-size: max(14px, 1.1cqw);
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  transition: opacity .3s;
+}
+.loaf .done { opacity: 0 }
+@media (min-width: 761px) and (max-width: 1159px) { .loaf { top: 65px } }
+@media (max-width: 760px) { .loaf { display: none } }
+@media (prefers-reduced-motion: reduce) { .loaf p { transition: none } }

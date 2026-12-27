@@ -1,0 +1,3 @@
+# Keep the final record byte for byte, so its checksums still match.
+FINAL_ATTEMPT.json -text
+results/final.json -text

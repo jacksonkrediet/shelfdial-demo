@@ -1,0 +1,49 @@
+date,period,category,coverage_pct,forecast_pct,in_stock_pct,gap_points
+week,all hours,High,0.0,,,
+week,all hours,Medium,100.0,82.33332,81.18326,1.15007
+week,all hours,Low,0.0,,,
+week,evening,High,0.0,,,
+week,evening,Medium,100.0,82.33332,67.15181,15.18151
+week,evening,Low,0.0,,,
+2024-06-05,all hours,High,0.0,,,
+2024-06-05,all hours,Medium,100.0,82.33332,76.56173,5.77159
+2024-06-05,all hours,Low,0.0,,,
+2024-06-05,evening,High,0.0,,,
+2024-06-05,evening,Medium,100.0,82.33332,56.296,26.03732
+2024-06-05,evening,Low,0.0,,,
+2024-06-06,all hours,High,0.0,,,
+2024-06-06,all hours,Medium,100.0,82.33332,78.80547,3.52786
+2024-06-06,all hours,Low,0.0,,,
+2024-06-06,evening,High,0.0,,,
+2024-06-06,evening,Medium,100.0,82.33332,63.182,19.15132
+2024-06-06,evening,Low,0.0,,,
+2024-06-07,all hours,High,0.0,,,
+2024-06-07,all hours,Medium,100.0,82.33332,84.00053,-1.66721
+2024-06-07,all hours,Low,0.0,,,
+2024-06-07,evening,High,0.0,,,
+2024-06-07,evening,Medium,100.0,82.33332,72.5,9.83332
+2024-06-07,evening,Low,0.0,,,
+2024-06-08,all hours,High,0.0,,,
+2024-06-08,all hours,Medium,100.0,82.33332,82.4216,-0.08828
+2024-06-08,all hours,Low,0.0,,,
+2024-06-08,evening,High,0.0,,,
+2024-06-08,evening,Medium,100.0,82.33332,70.52933,11.80399
+2024-06-08,evening,Low,0.0,,,
+2024-06-09,all hours,High,0.0,,,
+2024-06-09,all hours,Medium,100.0,82.33332,81.9604,0.37292
+2024-06-09,all hours,Low,0.0,,,
+2024-06-09,evening,High,0.0,,,
+2024-06-09,evening,Medium,100.0,82.33332,70.43,11.90332
+2024-06-09,evening,Low,0.0,,,
+2024-06-10,all hours,High,0.0,,,
+2024-06-10,all hours,Medium,100.0,82.33332,80.8704,1.46292
+2024-06-10,all hours,Low,0.0,,,
+2024-06-10,evening,High,0.0,,,
+2024-06-10,evening,Medium,100.0,82.33332,67.16333,15.16999
+2024-06-10,evening,Low,0.0,,,
+2024-06-11,all hours,High,0.0,,,
+2024-06-11,all hours,Medium,100.0,82.33332,83.66267,-1.32934
+2024-06-11,all hours,Low,0.0,,,
+2024-06-11,evening,High,0.0,,,
+2024-06-11,evening,Medium,100.0,82.33332,69.962,12.37132
+2024-06-11,evening,Low,0.0,,,

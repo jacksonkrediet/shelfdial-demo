@@ -1,0 +1,49 @@
+date,period,category,coverage_pct,forecast_pct,in_stock_pct,gap_points
+week,all hours,High,40.0,91.69956,93.79862,-2.09906
+week,all hours,Medium,60.0,73.21593,77.34092,-4.12499
+week,all hours,Low,0.0,,,
+week,evening,High,0.0,,,
+week,evening,Medium,100.0,65.80407,70.64895,-4.84488
+week,evening,Low,0.0,,,
+2024-05-29,all hours,High,40.0,91.69956,93.78733,-2.08777
+2024-05-29,all hours,Medium,60.0,73.21593,76.73956,-3.52363
+2024-05-29,all hours,Low,0.0,,,
+2024-05-29,evening,High,0.0,,,
+2024-05-29,evening,Medium,100.0,65.80407,69.15533,-3.35126
+2024-05-29,evening,Low,0.0,,,
+2024-05-30,all hours,High,40.0,91.69956,94.79633,-3.09677
+2024-05-30,all hours,Medium,60.0,73.21593,80.18378,-6.96785
+2024-05-30,all hours,Low,0.0,,,
+2024-05-30,evening,High,0.0,,,
+2024-05-30,evening,Medium,100.0,65.80407,73.46267,-7.6586
+2024-05-30,evening,Low,0.0,,,
+2024-05-31,all hours,High,40.0,91.69956,93.871,-2.17144
+2024-05-31,all hours,Medium,60.0,73.21593,78.812,-5.59607
+2024-05-31,all hours,Low,0.0,,,
+2024-05-31,evening,High,0.0,,,
+2024-05-31,evening,Medium,100.0,65.80407,72.49733,-6.69326
+2024-05-31,evening,Low,0.0,,,
+2024-06-01,all hours,High,40.0,91.69956,94.14067,-2.44111
+2024-06-01,all hours,Medium,60.0,73.21593,79.956,-6.74007
+2024-06-01,all hours,Low,0.0,,,
+2024-06-01,evening,High,0.0,,,
+2024-06-01,evening,Medium,100.0,65.80407,74.72,-8.91593
+2024-06-01,evening,Low,0.0,,,
+2024-06-02,all hours,High,40.0,91.69956,94.13,-2.43044
+2024-06-02,all hours,Medium,60.0,73.21593,78.55333,-5.3374
+2024-06-02,all hours,Low,0.0,,,
+2024-06-02,evening,High,0.0,,,
+2024-06-02,evening,Medium,100.0,65.80407,72.83333,-7.02926
+2024-06-02,evening,Low,0.0,,,
+2024-06-03,all hours,High,40.0,91.69956,94.54367,-2.84411
+2024-06-03,all hours,Medium,60.0,73.21593,78.75578,-5.53985
+2024-06-03,all hours,Low,0.0,,,
+2024-06-03,evening,High,0.0,,,
+2024-06-03,evening,Medium,100.0,65.80407,71.94267,-6.1386
+2024-06-03,evening,Low,0.0,,,
+2024-06-04,all hours,High,40.0,91.69956,91.32133,0.37823
+2024-06-04,all hours,Medium,60.0,73.21593,68.386,4.82993
+2024-06-04,all hours,Low,0.0,,,
+2024-06-04,evening,High,0.0,,,
+2024-06-04,evening,Medium,100.0,65.80407,59.93133,5.87274
+2024-06-04,evening,Low,0.0,,,

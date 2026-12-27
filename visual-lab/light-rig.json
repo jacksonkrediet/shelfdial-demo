@@ -1,0 +1,187 @@
+{
+ "about": "P03.5 four-light rig for the country loaf. Lengths in metres, angles in degrees, colors as linear RGB. Axes: x right, y away from the camera, z up. Minus direction means left of the camera.",
+ "order": [
+  "morning",
+  "midday",
+  "afternoon",
+  "evening"
+ ],
+ "lights": {
+  "morning": {
+   "direction_degrees_from_camera": -65,
+   "height_degrees": 44,
+   "direction_to_light_xyz": [
+    -0.6519,
+    -0.304,
+    0.6947
+   ],
+   "color_kelvin": 5000,
+   "color_linear_rgb": [
+    1.0754,
+    0.9909,
+    0.8684
+   ],
+   "sun_strength": 4.5,
+   "surrounding_strength": 0.45,
+   "surrounding_color_linear_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "midday": {
+   "direction_degrees_from_camera": -20,
+   "height_degrees": 62,
+   "direction_to_light_xyz": [
+    -0.1606,
+    -0.4412,
+    0.8829
+   ],
+   "color_kelvin": 5600,
+   "color_linear_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sun_strength": 3.85,
+   "surrounding_strength": 0.38,
+   "surrounding_color_linear_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "afternoon": {
+   "direction_degrees_from_camera": 42,
+   "height_degrees": 50,
+   "direction_to_light_xyz": [
+    0.4301,
+    -0.4777,
+    0.766
+   ],
+   "color_kelvin": 4750,
+   "color_linear_rgb": [
+    1.1139,
+    0.9854,
+    0.8088
+   ],
+   "sun_strength": 3.9,
+   "surrounding_strength": 0.38,
+   "surrounding_color_linear_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "evening": {
+   "direction_degrees_from_camera": 85,
+   "height_degrees": 40,
+   "direction_to_light_xyz": [
+    0.7631,
+    -0.0668,
+    0.6428
+   ],
+   "color_kelvin": 4400,
+   "color_linear_rgb": [
+    1.1767,
+    0.9757,
+    0.7205
+   ],
+   "sun_strength": 4.55,
+   "surrounding_strength": 0.62,
+   "surrounding_color_linear_rgb": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "light_width_degrees": 15,
+ "white_balance_kelvin": 5600,
+ "between_times": "Blend direction, height, strengths and linear RGB colors in this order. Direction runs one way, from left to right.",
+ "units": {
+  "sun_strength": "Blender sun strength (W/m2)",
+  "surrounding_strength": "Blender world strength (even light from every direction)",
+  "three_js_starting_point": "Untested: DirectionalLight intensity = sun_strength; AmbientLight intensity = surrounding_strength x 3.1416; toneMappingExposure = 2^exposure. Confirm in the browser step."
+ },
+ "camera": {
+  "position": [
+   -0.003,
+   -1.9497,
+   0.6885
+  ],
+  "aim": [
+   -0.003,
+   0,
+   0.055
+  ],
+  "height_degrees": 18,
+  "lens_mm": 90,
+  "sensor_width_mm": 36,
+  "horizontal_view_degrees": 22.62,
+  "vertical_view_degrees_at_3_2": 15.189,
+  "distance": 2.05,
+  "frame_width_at_aim": 0.82,
+  "picture_pixels": [
+   2400,
+   1600
+  ],
+  "phone_crop_pixels_left_top_width_height": [
+   560,
+   0,
+   1280,
+   1600
+  ]
+ },
+ "loaf": {
+  "turn_degrees": 340,
+  "turn_allowed_each_way_degrees": 25,
+  "lowered_below_first_contact": 0.003,
+  "tilt_degrees": 0,
+  "flour_normal_strength": 0.45,
+  "normal_texture": "normal_45.png",
+  "model_to_scene_matrix_rows": [
+   [
+    0.068338,
+    0.024874,
+    -0.000136,
+    -7.6e-05
+   ],
+   [
+    -0.02487,
+    0.068333,
+    0.000892,
+    0.000454
+   ],
+   [
+    0.000432,
+    -0.000791,
+    0.072718,
+    0.067547
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ "surface": {
+  "name": "warm light stone",
+  "color_linear_rgb": [
+   0.475,
+   0.44,
+   0.392
+  ],
+  "variation_plus_minus_about": 0.045,
+  "roughness": 0.92,
+  "specular_level": 0.12,
+  "note": "Variation is generated in Blender and must be baked to a texture for the browser."
+ },
+ "view": {
+  "color_view": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure_stops": 0.1
+ }
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShelfDial — Grocery availability forecast</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-16.png" sizes="16x16">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="shelfdial-logo-color.svg" alt="ShelfDial">
+      <div id="items" role="group" aria-label="Food"></div>
+      <p>Historical forecast demo. Not live inventory.</p>
+    </header>
+    <section class="answer" aria-live="polite" aria-atomic="true">
+      <h1>Will there be <span id="food"></span> at <u id="time"></u>?</h1>
+      <div class="number"><span id="chance"></span><span>%</span></div>
+      <p id="rating"></p>
+      <p id="fact"></p>
+    </section>
+    <picture><source media="(max-width: 760px)"><img alt="" fetchpriority="high"></picture>
+    <div class="controls">
+      <label for="hour">When will you get there?</label>
+      <label class="store">At <span id="location"></span>
+        <select id="store" aria-label="Store"></select>
+      </label>
+      <small>Example foods and stores.</small>
+    </div>
+    <div class="chart">
+      <svg aria-hidden="true" preserveAspectRatio="none"></svg>
+      <div id="points" aria-hidden="true"></div>
+      <input type="range" id="hour" aria-describedby="time" min="7" max="21" step="1">
+    </div>
+    <section class="evidence">
+      <h2>How do we know?</h2>
+      <div class="columns">
+        <div>
+          <div class="figure" id="share" aria-hidden="true"></div>
+          <p id="locations"></p>
+        </div>
+        <div>
+          <div id="days" aria-hidden="true"></div>
+          <p id="record"></p>
+          <small>In the two weeks before. Filled means in stock.</small>
+        </div>
+        <div>
+          <div class="figure" aria-hidden="true">93%</div>
+          <p>In the full test week, items rated “most likely” were in stock 93% of the time. For the items on this page, a simpler method did better. <a href="how-we-tested-it.html">See how we tested it</a></p>
+        </div>
+      </div>
+    </section>
+    <footer>A demo of something a store’s app could do. It uses 2024 data from delivery warehouses in China. Store and item names are made up. We can’t see the shelf or know when it’s restocked. <a href="how-we-tested-it.html#credits">Data and credits</a></footer>
+  </main>
+  <script src="js/focus.js"></script>
+</body>
+</html>

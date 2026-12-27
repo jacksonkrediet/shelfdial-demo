@@ -1,0 +1,46 @@
+{
+  "seed": 20261224,
+  "rule": "Uniform over all sets of three stores in one city sharing at least six products, then six of the shared products. No stock or accuracy data used.",
+  "qualifying_sets": 4516830,
+  "city": 0,
+  "products_shared": 41,
+  "stores": [
+    35,
+    231,
+    536
+  ],
+  "products": [
+    4,
+    140,
+    201,
+    300,
+    422,
+    486
+  ],
+  "history_rows": [
+    [
+      2107,
+      2135,
+      2137,
+      2141,
+      2149,
+      2150
+    ],
+    [
+      15222,
+      15256,
+      15259,
+      15269,
+      15275,
+      15281
+    ],
+    [
+      33462,
+      33490,
+      33494,
+      33506,
+      33513,
+      33519
+    ]
+  ]
+}

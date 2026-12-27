@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "handoff/contract.json": "9795574d1c7dd9efbfc12620984ac868a821396d8eaf6bdbe27be14d08602313",
+    "handoff/score.py": "7e4193e2856132a78c1a3033bebe7bb13efa7d20f316f301b9715be0ba0192cc",
+    "handoff/common.py": "679d1a9f15c0979edf95ff95bd2750e1077d1ffbeeb6001380d5688df067a29a",
+    "data/history.npz": "a407ab885f91c3404cb5ceb34c49f783f2416b28237e3487ab7a76d1f6b74823",
+    "predictions/final.npz": "b7b99348c7749e9f037ec87aa1dd408bfb32ab27ec869929cb76b15b4e1dc548",
+    "predictions/display.json": "a0d8e63672af5fda577bab09a14168722bfaa70149ca54b754c1f02416ba9cbf",
+    "predictions/final_correction.json": "b1088de5d65456499bcb9bf4db190b3eab9ee07ca0c59dfafae44186e9c1625b",
+    "settings.json": "b1088de5d65456499bcb9bf4db190b3eab9ee07ca0c59dfafae44186e9c1625b",
+    "model.py": "5070901cf434bb0919692c1b9dd7625fa683a6e3aa9bd3f126832a61be62a2f5",
+    "display.py": "9a35840e5b34847c0ecf1a44247e930d5d2650e7db27b165adf2caa3b7f2b369",
+    "run.py": "5561bec4e44bc15a45a38a9e4dd8c4a26df14b48555d0a9b2ecf1b3dcd99b8ce"
+  }
+}

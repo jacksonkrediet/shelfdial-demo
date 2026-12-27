@@ -1,0 +1,26 @@
+{
+  "tune1": {
+    "time_only_brier": 0.13332,
+    "item_history_brier": 0.13121
+  },
+  "tune2": {
+    "time_only_brier": 0.13269,
+    "item_history_brier": 0.13128
+  },
+  "tune3": {
+    "time_only_brier": 0.12573,
+    "item_history_brier": 0.126
+  },
+  "tune4": {
+    "time_only_brier": 0.14097,
+    "item_history_brier": 0.14118
+  },
+  "confirm1": {
+    "time_only_brier": 0.14574,
+    "item_history_brier": 0.14105
+  },
+  "confirm2": {
+    "time_only_brier": 0.1429,
+    "item_history_brier": 0.14144
+  }
+}

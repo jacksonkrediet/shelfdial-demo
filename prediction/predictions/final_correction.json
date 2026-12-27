@@ -1,0 +1,9 @@
+{
+  "settings": {
+    "history_days": 14,
+    "product_weight": 1000,
+    "store_weight": 2000,
+    "pooled_weight": 224
+  },
+  "correction": null
+}

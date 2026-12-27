@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How we tested it — ShelfDial</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-16.png" sizes="16x16">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="testing">
+    <header>
+      <img src="shelfdial-logo-color.svg" alt="ShelfDial">
+      <a href="./">Back to the forecast</a>
+    </header>
+    <h1>How we tested it</h1>
+    <section>
+      <h2>The result</h2>
+      <div>
+        <p>We tested this forecast once, on a week it hadn’t seen: June 26 to July 2, 2024, across 50,000 item and location histories.</p>
+        <table>
+        <thead>
+          <tr><th scope="col">We said</th><th scope="col">Average forecast</th><th scope="col">Actually in stock</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">High</th><td>93%</td><td>93%</td></tr>
+          <tr><th scope="row">Medium</th><td>74%</td><td>74%</td></tr>
+          <tr><th scope="row">Low</th><td>51%</td><td>56%</td></tr>
+        </tbody>
+        </table>
+      </div>
+      <div>
+        <p><strong>For the 18 item and store combinations shown here, simple item history beat our forecast.</strong> Our Brier score was 6.3% worse than using each item’s own history. They were in stock 90% of the time, and we forecast 84%. We chose them at random before the test and haven’t swapped them.</p>
+        <p>Its Brier score, a measure of prediction error where lower is better, improved by 4.3% over using the time of day alone and by 3.4% over using each item’s own history. Those are small gains.</p>
+        <p><strong>Single days vary.</strong> Evening forecasts averaged about 11 points too low on one day and 6 too high on another.</p>
+      </div>
+    </section>
+    <section>
+      <h2>How to read it</h2>
+      <div>
+        <p>The percentage is the forecast chance that the item was recorded in stock at that hour, on any day of that 2024 week. High is 85% or more. Medium is 60% to under 85%. Low is under 60%. Percentages are rounded down.</p>
+        <p>“Most likely” means High, “Probably” means Medium, and “Don’t count on it” means Low.</p>
+      </div>
+      <div>
+        <p>It doesn’t know when a store restocks, or what is on the shelf right now. It learns only from how often items were in stock at each hour.</p>
+        <p>It covers one summer week at grocery delivery warehouses in China, not walk-in stores. Each pattern comes from an unnamed grocery item, not the product pictured. For these items, the store makes little difference. The hour matters more.</p>
+      </div>
+    </section>
+    <section id="credits">
+      <h2>Credits</h2>
+      <div>
+        <p>Data: <a href="https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K">FreshRetailNet-50K</a> by Dingdong-Inc, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We combined its records into forecasts. Dingdong-Inc doesn’t endorse this project.</p>
+        <p>ShelfDial began as Jackson Krediet’s project in the eCornell Product Management Certificate. Jackson later developed it into this working demo, outside the course and with AI tools.</p>
+        <p>ShelfDial’s store and product names are made up and don’t describe any real retailer.</p>
+      </div>
+      <div>
+        <p>Loaf: 3D scan “<a href="https://sketchfab.com/3d-models/homemade-bread-rawscan-f95a2e18d8454902a779360306d680c5">Homemade Bread RAWscan</a>” by Andrea Spognetta, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, adapted. Color, surface textures and minor geometry were adjusted. The other food pictures are AI-generated illustrations.</p>
+      </div>
+    </section>
+  </main>
+  <script src="js/focus.js"></script>
+  <script>
+    if (history.length > 1 && (document.referrer === new URL('./', location.href).href ||
+        document.referrer === new URL('index.html', location.href).href)) {
+      document.querySelector('header a').onclick = event => {
+        event.preventDefault();
+        history.back();
+      };
+    }
+  </script>
+</body>
+</html>

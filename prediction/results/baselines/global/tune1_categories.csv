@@ -1,0 +1,49 @@
+date,period,category,coverage_pct,forecast_pct,in_stock_pct,gap_points
+week,all hours,High,0.0,,,
+week,all hours,Medium,100.0,78.71754,82.65286,-3.93532
+week,all hours,Low,0.0,,,
+week,evening,High,0.0,,,
+week,evening,Medium,100.0,78.71754,68.56714,10.1504
+week,evening,Low,0.0,,,
+2024-05-15,all hours,High,0.0,,,
+2024-05-15,all hours,Medium,100.0,78.71754,81.83707,-3.11953
+2024-05-15,all hours,Low,0.0,,,
+2024-05-15,evening,High,0.0,,,
+2024-05-15,evening,Medium,100.0,78.71754,66.01667,12.70087
+2024-05-15,evening,Low,0.0,,,
+2024-05-16,all hours,High,0.0,,,
+2024-05-16,all hours,Medium,100.0,78.71754,82.15347,-3.43593
+2024-05-16,all hours,Low,0.0,,,
+2024-05-16,evening,High,0.0,,,
+2024-05-16,evening,Medium,100.0,78.71754,67.306,11.41154
+2024-05-16,evening,Low,0.0,,,
+2024-05-17,all hours,High,0.0,,,
+2024-05-17,all hours,Medium,100.0,78.71754,84.36533,-5.6478
+2024-05-17,all hours,Low,0.0,,,
+2024-05-17,evening,High,0.0,,,
+2024-05-17,evening,Medium,100.0,78.71754,71.96067,6.75687
+2024-05-17,evening,Low,0.0,,,
+2024-05-18,all hours,High,0.0,,,
+2024-05-18,all hours,Medium,100.0,78.71754,83.0572,-4.33966
+2024-05-18,all hours,Low,0.0,,,
+2024-05-18,evening,High,0.0,,,
+2024-05-18,evening,Medium,100.0,78.71754,71.91133,6.8062
+2024-05-18,evening,Low,0.0,,,
+2024-05-19,all hours,High,0.0,,,
+2024-05-19,all hours,Medium,100.0,78.71754,82.43413,-3.7166
+2024-05-19,all hours,Low,0.0,,,
+2024-05-19,evening,High,0.0,,,
+2024-05-19,evening,Medium,100.0,78.71754,69.17933,9.5382
+2024-05-19,evening,Low,0.0,,,
+2024-05-20,all hours,High,0.0,,,
+2024-05-20,all hours,Medium,100.0,78.71754,84.46373,-5.7462
+2024-05-20,all hours,Low,0.0,,,
+2024-05-20,evening,High,0.0,,,
+2024-05-20,evening,Medium,100.0,78.71754,69.978,8.73954
+2024-05-20,evening,Low,0.0,,,
+2024-05-21,all hours,High,0.0,,,
+2024-05-21,all hours,Medium,100.0,78.71754,80.25907,-1.54153
+2024-05-21,all hours,Low,0.0,,,
+2024-05-21,evening,High,0.0,,,
+2024-05-21,evening,Medium,100.0,78.71754,63.618,15.09954
+2024-05-21,evening,Low,0.0,,,

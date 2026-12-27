@@ -1,0 +1,989 @@
+{
+  "fold": "tune1",
+  "passed": true,
+  "checks": {
+    "1 beats time-only": true,
+    "2 honest percentages": true,
+    "3 High is dependable": true,
+    "4 labels in order every day": true,
+    "5 fewer empty evening trips": true
+  },
+  "judged_values_unrounded": {
+    "error_reduction_pct": 5.67066991041022,
+    "gap_points": -4.144049612461876,
+    "evening_gap_points": -5.340713844587331,
+    "calibration_error_points": 4.336266796124249,
+    "high_in_stock_pct": 94.84909777583306,
+    "evening_high_in_stock_pct": 92.801426342768,
+    "evening_trip_gain_points": 8.495142857142856
+  },
+  "week": {
+    "in_stock_pct": 82.65286,
+    "brier": 0.12576,
+    "brier_time_only": 0.13332,
+    "brier_item_history": 0.13121,
+    "error_reduction_pct": 5.67067,
+    "error_reduction_vs_item_history_pct": 4.15724,
+    "log_loss": 0.40107,
+    "gap_points": -4.14405,
+    "evening_gap_points": -5.34071,
+    "calibration_error_points": 4.33627,
+    "high_share_pct": 40.13573,
+    "medium_share_pct": 47.84587,
+    "low_share_pct": 12.0184,
+    "high_in_stock_pct": 94.8491,
+    "medium_in_stock_pct": 79.52262,
+    "low_in_stock_pct": 54.38486,
+    "evening_high_share_pct": 0.42733,
+    "evening_high_in_stock_pct": 92.80143,
+    "evening_trip_gain_points": 8.49514
+  },
+  "days": [
+    {
+      "date": "2024-05-15",
+      "in_stock_pct": 81.83707,
+      "brier": 0.12885,
+      "brier_time_only": 0.13519,
+      "brier_item_history": 0.13361,
+      "error_reduction_pct": 4.69402,
+      "error_reduction_vs_item_history_pct": 3.56623,
+      "log_loss": 0.40802,
+      "gap_points": -3.32826,
+      "evening_gap_points": -2.79024,
+      "calibration_error_points": 3.55636,
+      "high_share_pct": 40.13573,
+      "medium_share_pct": 47.84587,
+      "low_share_pct": 12.0184,
+      "high_in_stock_pct": 94.66577,
+      "medium_in_stock_pct": 78.2365,
+      "low_in_stock_pct": 53.32934,
+      "evening_high_share_pct": 0.42733,
+      "evening_high_in_stock_pct": 90.48362,
+      "evening_trip_gain_points": 7.97133
+    },
+    {
+      "date": "2024-05-16",
+      "in_stock_pct": 82.15347,
+      "brier": 0.1276,
+      "brier_time_only": 0.1352,
+      "brier_item_history": 0.13305,
+      "error_reduction_pct": 5.62,
+      "error_reduction_vs_item_history_pct": 4.09876,
+      "log_loss": 0.4045,
+      "gap_points": -3.64466,
+      "evening_gap_points": -4.07957,
+      "calibration_error_points": 3.72787,
+      "high_share_pct": 40.13573,
+      "medium_share_pct": 47.84587,
+      "low_share_pct": 12.0184,
+      "high_in_stock_pct": 95.26108,
+      "medium_in_stock_pct": 78.0353,
+      "low_in_stock_pct": 54.7749,
+      "evening_high_share_pct": 0.42733,
+      "evening_high_in_stock_pct": 91.57566,
+      "evening_trip_gain_points": 7.73933
+    },
+    {
+      "date": "2024-05-17",
+      "in_stock_pct": 84.36533,
+      "brier": 0.11947,
+      "brier_time_only": 0.12672,
+      "brier_item_history": 0.12574,
+      "error_reduction_pct": 5.72223,
+      "error_reduction_vs_item_history_pct": 4.98498,
+      "log_loss": 0.38561,
+      "gap_points": -5.85653,
+      "evening_gap_points": -8.73424,
+      "calibration_error_points": 5.88035,
+      "high_share_pct": 40.13573,
+      "medium_share_pct": 47.84587,
+      "low_share_pct": 12.0184,
+      "high_in_stock_pct": 95.48565,
+      "medium_in_stock_pct": 81.4209,
+      "low_in_stock_pct": 58.95072,
+      "evening_high_share_pct": 0.42733,
+      "evening_high_in_stock_pct": 93.91576,
+      "evening_trip_gain_points": 7.11533
+    },
+    {
+      "date": "2024-05-18",
+      "in_stock_pct": 83.0572,
+      "brier": 0.12706,
+      "brier_time_only": 0.13559,
+      "brier_item_history": 0.13086,
+      "error_reduction_pct": 6.29425,
+      "error_reduction_vs_item_history_pct": 2.9109,
+      "log_loss": 0.40539,
+      "gap_points": -4.54839,
+      "evening_gap_points": -8.6849,
+      "calibration_error_points": 4.64049,
+      "high_share_pct": 40.13573,
+      "medium_share_pct": 47.84587,
+      "low_share_pct": 12.0184,
+      "high_in_stock_pct": 94.26479,
+      "medium_in_stock_pct": 79.95452,
+      "low_in_stock_pct": 57.9811,
+      "evening_high_share_pct": 0.42733,
+      "evening_high_in_stock_pct": 95.16381,
+      "evening_trip_gain_points": 7.88467
+    },
+    {
+      "date": "2024-05-19",
+      "in_stock_pct": 82.43413,
+      "brier": 0.12648,
+      "brier_time_only": 0.13537,
+      "brier_item_history": 0.13315,
+      "error_reduction_pct": 6.56358,
+      "error_reduction_vs_item_history_pct": 5.00841,
+      "log_loss": 0.40308,
+      "gap_points": -3.92533,
+      "evening_gap_points": -5.9529,
+      "calibration_error_points": 4.43076,
+      "high_share_pct": 40.13573,
+      "medium_share_pct": 47.84587,
+      "low_share_pct": 12.0184,
+      "high_in_stock_pct": 94.70464,
+      "medium_in_stock_pct": 79.50196,
+      "low_in_stock_pct": 53.12965,
+      "evening_high_share_pct": 0.42733,
+      "evening_high_in_stock_pct": 88.14353,
+      "evening_trip_gain_points": 9.35933
+    },
+    {
+      "date": "2024-05-20",
+      "in_stock_pct": 84.46373,
+      "brier": 0.11626,
+      "brier_time_only": 0.1227,
+      "brier_item_history": 0.12177,
+      "error_reduction_pct": 5.24887,
+      "error_reduction_vs_item_history_pct": 4.52865,
+      "log_loss": 0.37788,
+      "gap_points": -5.95493,
+      "evening_gap_points": -6.75157,
+      "calibration_error_points": 6.12774,
+      "high_share_pct": 40.13573,
+      "medium_share_pct": 47.84587,
+      "low_share_pct": 12.0184,
+      "high_in_stock_pct": 95.86071,
+      "medium_in_stock_pct": 82.39932,
+      "low_in_stock_pct": 54.6218,
+      "evening_high_share_pct": 0.42733,
+      "evening_high_in_stock_pct": 96.56786,
+      "evening_trip_gain_points": 9.766
+    },
+    {
+      "date": "2024-05-21",
+      "in_stock_pct": 80.25907,
+      "brier": 0.13458,
+      "brier_time_only": 0.14245,
+      "brier_item_history": 0.14029,
+      "error_reduction_pct": 5.52104,
+      "error_reduction_vs_item_history_pct": 4.06606,
+      "log_loss": 0.42302,
+      "gap_points": -1.75026,
+      "evening_gap_points": -0.39157,
+      "calibration_error_points": 2.60894,
+      "high_share_pct": 40.13573,
+      "medium_share_pct": 47.84587,
+      "low_share_pct": 12.0184,
+      "high_in_stock_pct": 93.70104,
+      "medium_in_stock_pct": 77.10983,
+      "low_in_stock_pct": 47.90654,
+      "evening_high_share_pct": 0.42733,
+      "evening_high_in_stock_pct": 93.75975,
+      "evening_trip_gain_points": 9.63
+    }
+  ],
+  "by_category": [
+    {
+      "date": "week",
+      "period": "all hours",
+      "category": "High",
+      "coverage_pct": 40.13573,
+      "forecast_pct": 92.32685,
+      "in_stock_pct": 94.8491,
+      "gap_points": -2.52225
+    },
+    {
+      "date": "week",
+      "period": "all hours",
+      "category": "Medium",
+      "coverage_pct": 47.84587,
+      "forecast_pct": 73.70711,
+      "in_stock_pct": 79.52262,
+      "gap_points": -5.8155
+    },
+    {
+      "date": "week",
+      "period": "all hours",
+      "category": "Low",
+      "coverage_pct": 12.0184,
+      "forecast_pct": 51.47891,
+      "in_stock_pct": 54.38486,
+      "gap_points": -2.90596
+    },
+    {
+      "date": "week",
+      "period": "evening",
+      "category": "High",
+      "coverage_pct": 0.42733,
+      "forecast_pct": 85.9454,
+      "in_stock_pct": 92.80143,
+      "gap_points": -6.85603
+    },
+    {
+      "date": "week",
+      "period": "evening",
+      "category": "Medium",
+      "coverage_pct": 68.32067,
+      "forecast_pct": 68.42822,
+      "in_stock_pct": 74.99634,
+      "gap_points": -6.56812
+    },
+    {
+      "date": "week",
+      "period": "evening",
+      "category": "Low",
+      "coverage_pct": 31.252,
+      "forecast_pct": 51.54402,
+      "in_stock_pct": 54.18076,
+      "gap_points": -2.63674
+    },
+    {
+      "date": "2024-05-15",
+      "period": "all hours",
+      "category": "High",
+      "coverage_pct": 40.13573,
+      "forecast_pct": 92.32685,
+      "in_stock_pct": 94.66577,
+      "gap_points": -2.33892
+    },
+    {
+      "date": "2024-05-15",
+      "period": "all hours",
+      "category": "Medium",
+      "coverage_pct": 47.84587,
+      "forecast_pct": 73.70711,
+      "in_stock_pct": 78.2365,
+      "gap_points": -4.52939
+    },
+    {
+      "date": "2024-05-15",
+      "period": "all hours",
+      "category": "Low",
+      "coverage_pct": 12.0184,
+      "forecast_pct": 51.47891,
+      "in_stock_pct": 53.32934,
+      "gap_points": -1.85043
+    },
+    {
+      "date": "2024-05-15",
+      "period": "evening",
+      "category": "High",
+      "coverage_pct": 0.42733,
+      "forecast_pct": 85.9454,
+      "in_stock_pct": 90.48362,
+      "gap_points": -4.53822
+    },
+    {
+      "date": "2024-05-15",
+      "period": "evening",
+      "category": "Medium",
+      "coverage_pct": 68.32067,
+      "forecast_pct": 68.42822,
+      "in_stock_pct": 71.94016,
+      "gap_points": -3.51194
+    },
+    {
+      "date": "2024-05-15",
+      "period": "evening",
+      "category": "Low",
+      "coverage_pct": 31.252,
+      "forecast_pct": 51.54402,
+      "in_stock_pct": 52.73263,
+      "gap_points": -1.18861
+    },
+    {
+      "date": "2024-05-16",
+      "period": "all hours",
+      "category": "High",
+      "coverage_pct": 40.13573,
+      "forecast_pct": 92.32685,
+      "in_stock_pct": 95.26108,
+      "gap_points": -2.93423
+    },
+    {
+      "date": "2024-05-16",
+      "period": "all hours",
+      "category": "Medium",
+      "coverage_pct": 47.84587,
+      "forecast_pct": 73.70711,
+      "in_stock_pct": 78.0353,
+      "gap_points": -4.32819
+    },
+    {
+      "date": "2024-05-16",
+      "period": "all hours",
+      "category": "Low",
+      "coverage_pct": 12.0184,
+      "forecast_pct": 51.47891,
+      "in_stock_pct": 54.7749,
+      "gap_points": -3.29599
+    },
+    {
+      "date": "2024-05-16",
+      "period": "evening",
+      "category": "High",
+      "coverage_pct": 0.42733,
+      "forecast_pct": 85.9454,
+      "in_stock_pct": 91.57566,
+      "gap_points": -5.63027
+    },
+    {
+      "date": "2024-05-16",
+      "period": "evening",
+      "category": "Medium",
+      "coverage_pct": 68.32067,
+      "forecast_pct": 68.42822,
+      "in_stock_pct": 73.23016,
+      "gap_points": -4.80193
+    },
+    {
+      "date": "2024-05-16",
+      "period": "evening",
+      "category": "Low",
+      "coverage_pct": 31.252,
+      "forecast_pct": 51.54402,
+      "in_stock_pct": 54.02321,
+      "gap_points": -2.47919
+    },
+    {
+      "date": "2024-05-17",
+      "period": "all hours",
+      "category": "High",
+      "coverage_pct": 40.13573,
+      "forecast_pct": 92.32685,
+      "in_stock_pct": 95.48565,
+      "gap_points": -3.1588
+    },
+    {
+      "date": "2024-05-17",
+      "period": "all hours",
+      "category": "Medium",
+      "coverage_pct": 47.84587,
+      "forecast_pct": 73.70711,
+      "in_stock_pct": 81.4209,
+      "gap_points": -7.71378
+    },
+    {
+      "date": "2024-05-17",
+      "period": "all hours",
+      "category": "Low",
+      "coverage_pct": 12.0184,
+      "forecast_pct": 51.47891,
+      "in_stock_pct": 58.95072,
+      "gap_points": -7.47181
+    },
+    {
+      "date": "2024-05-17",
+      "period": "evening",
+      "category": "High",
+      "coverage_pct": 0.42733,
+      "forecast_pct": 85.9454,
+      "in_stock_pct": 93.91576,
+      "gap_points": -7.97036
+    },
+    {
+      "date": "2024-05-17",
+      "period": "evening",
+      "category": "Medium",
+      "coverage_pct": 68.32067,
+      "forecast_pct": 68.42822,
+      "in_stock_pct": 77.64464,
+      "gap_points": -9.21641
+    },
+    {
+      "date": "2024-05-17",
+      "period": "evening",
+      "category": "Low",
+      "coverage_pct": 31.252,
+      "forecast_pct": 51.54402,
+      "in_stock_pct": 59.23461,
+      "gap_points": -7.69059
+    },
+    {
+      "date": "2024-05-18",
+      "period": "all hours",
+      "category": "High",
+      "coverage_pct": 40.13573,
+      "forecast_pct": 92.32685,
+      "in_stock_pct": 94.26479,
+      "gap_points": -1.93794
+    },
+    {
+      "date": "2024-05-18",
+      "period": "all hours",
+      "category": "Medium",
+      "coverage_pct": 47.84587,
+      "forecast_pct": 73.70711,
+      "in_stock_pct": 79.95452,
+      "gap_points": -6.24741
+    },
+    {
+      "date": "2024-05-18",
+      "period": "all hours",
+      "category": "Low",
+      "coverage_pct": 12.0184,
+      "forecast_pct": 51.47891,
+      "in_stock_pct": 57.9811,
+      "gap_points": -6.50219
+    },
+    {
+      "date": "2024-05-18",
+      "period": "evening",
+      "category": "High",
+      "coverage_pct": 0.42733,
+      "forecast_pct": 85.9454,
+      "in_stock_pct": 95.16381,
+      "gap_points": -9.21841
+    },
+    {
+      "date": "2024-05-18",
+      "period": "evening",
+      "category": "Medium",
+      "coverage_pct": 68.32067,
+      "forecast_pct": 68.42822,
+      "in_stock_pct": 77.75783,
+      "gap_points": -9.3296
+    },
+    {
+      "date": "2024-05-18",
+      "period": "evening",
+      "category": "Low",
+      "coverage_pct": 31.252,
+      "forecast_pct": 51.54402,
+      "in_stock_pct": 58.81224,
+      "gap_points": -7.26822
+    },
+    {
+      "date": "2024-05-19",
+      "period": "all hours",
+      "category": "High",
+      "coverage_pct": 40.13573,
+      "forecast_pct": 92.32685,
+      "in_stock_pct": 94.70464,
+      "gap_points": -2.37778
+    },
+    {
+      "date": "2024-05-19",
+      "period": "all hours",
+      "category": "Medium",
+      "coverage_pct": 47.84587,
+      "forecast_pct": 73.70711,
+      "in_stock_pct": 79.50196,
+      "gap_points": -5.79484
+    },
+    {
+      "date": "2024-05-19",
+      "period": "all hours",
+      "category": "Low",
+      "coverage_pct": 12.0184,
+      "forecast_pct": 51.47891,
+      "in_stock_pct": 53.12965,
+      "gap_points": -1.65074
+    },
+    {
+      "date": "2024-05-19",
+      "period": "evening",
+      "category": "High",
+      "coverage_pct": 0.42733,
+      "forecast_pct": 85.9454,
+      "in_stock_pct": 88.14353,
+      "gap_points": -2.19813
+    },
+    {
+      "date": "2024-05-19",
+      "period": "evening",
+      "category": "Medium",
+      "coverage_pct": 68.32067,
+      "forecast_pct": 68.42822,
+      "in_stock_pct": 76.42587,
+      "gap_points": -7.99765
+    },
+    {
+      "date": "2024-05-19",
+      "period": "evening",
+      "category": "Low",
+      "coverage_pct": 31.252,
+      "forecast_pct": 51.54402,
+      "in_stock_pct": 53.0782,
+      "gap_points": -1.53419
+    },
+    {
+      "date": "2024-05-20",
+      "period": "all hours",
+      "category": "High",
+      "coverage_pct": 40.13573,
+      "forecast_pct": 92.32685,
+      "in_stock_pct": 95.86071,
+      "gap_points": -3.53386
+    },
+    {
+      "date": "2024-05-20",
+      "period": "all hours",
+      "category": "Medium",
+      "coverage_pct": 47.84587,
+      "forecast_pct": 73.70711,
+      "in_stock_pct": 82.39932,
+      "gap_points": -8.6922
+    },
+    {
+      "date": "2024-05-20",
+      "period": "all hours",
+      "category": "Low",
+      "coverage_pct": 12.0184,
+      "forecast_pct": 51.47891,
+      "in_stock_pct": 54.6218,
+      "gap_points": -3.14289
+    },
+    {
+      "date": "2024-05-20",
+      "period": "evening",
+      "category": "High",
+      "coverage_pct": 0.42733,
+      "forecast_pct": 85.9454,
+      "in_stock_pct": 96.56786,
+      "gap_points": -10.62247
+    },
+    {
+      "date": "2024-05-20",
+      "period": "evening",
+      "category": "Medium",
+      "coverage_pct": 68.32067,
+      "forecast_pct": 68.42822,
+      "in_stock_pct": 77.65049,
+      "gap_points": -9.22227
+    },
+    {
+      "date": "2024-05-20",
+      "period": "evening",
+      "category": "Low",
+      "coverage_pct": 31.252,
+      "forecast_pct": 51.54402,
+      "in_stock_pct": 52.84142,
+      "gap_points": -1.2974
+    },
+    {
+      "date": "2024-05-21",
+      "period": "all hours",
+      "category": "High",
+      "coverage_pct": 40.13573,
+      "forecast_pct": 92.32685,
+      "in_stock_pct": 93.70104,
+      "gap_points": -1.37419
+    },
+    {
+      "date": "2024-05-21",
+      "period": "all hours",
+      "category": "Medium",
+      "coverage_pct": 47.84587,
+      "forecast_pct": 73.70711,
+      "in_stock_pct": 77.10983,
+      "gap_points": -3.40272
+    },
+    {
+      "date": "2024-05-21",
+      "period": "all hours",
+      "category": "Low",
+      "coverage_pct": 12.0184,
+      "forecast_pct": 51.47891,
+      "in_stock_pct": 47.90654,
+      "gap_points": 3.57236
+    },
+    {
+      "date": "2024-05-21",
+      "period": "evening",
+      "category": "High",
+      "coverage_pct": 0.42733,
+      "forecast_pct": 85.9454,
+      "in_stock_pct": 93.75975,
+      "gap_points": -7.81435
+    },
+    {
+      "date": "2024-05-21",
+      "period": "evening",
+      "category": "Medium",
+      "coverage_pct": 68.32067,
+      "forecast_pct": 68.42822,
+      "in_stock_pct": 70.32523,
+      "gap_points": -1.89701
+    },
+    {
+      "date": "2024-05-21",
+      "period": "evening",
+      "category": "Low",
+      "coverage_pct": 31.252,
+      "forecast_pct": 51.54402,
+      "in_stock_pct": 48.54303,
+      "gap_points": 3.00099
+    }
+  ],
+  "evening_trips": [
+    {
+      "date": "week",
+      "trips_made_pct": 25.0,
+      "empty_per_100_forecast": 20.04267,
+      "empty_per_100_item_history": 21.9198,
+      "empty_per_100_visiting_all": 31.43286,
+      "fewer_empty_than_item_history": 1.87714
+    },
+    {
+      "date": "week",
+      "trips_made_pct": 50.0,
+      "empty_per_100_forecast": 22.93771,
+      "empty_per_100_item_history": 24.4918,
+      "empty_per_100_visiting_all": 31.43286,
+      "fewer_empty_than_item_history": 1.55409
+    },
+    {
+      "date": "week",
+      "trips_made_pct": 75.0,
+      "empty_per_100_forecast": 25.72889,
+      "empty_per_100_item_history": 26.73164,
+      "empty_per_100_visiting_all": 31.43286,
+      "fewer_empty_than_item_history": 1.00275
+    },
+    {
+      "date": "2024-05-15",
+      "trips_made_pct": 25.0,
+      "empty_per_100_forecast": 22.98667,
+      "empty_per_100_item_history": 24.68199,
+      "empty_per_100_visiting_all": 33.98333,
+      "fewer_empty_than_item_history": 1.69532
+    },
+    {
+      "date": "2024-05-15",
+      "trips_made_pct": 50.0,
+      "empty_per_100_forecast": 26.012,
+      "empty_per_100_item_history": 27.0768,
+      "empty_per_100_visiting_all": 33.98333,
+      "fewer_empty_than_item_history": 1.0648
+    },
+    {
+      "date": "2024-05-15",
+      "trips_made_pct": 75.0,
+      "empty_per_100_forecast": 28.86489,
+      "empty_per_100_item_history": 29.16732,
+      "empty_per_100_visiting_all": 33.98333,
+      "fewer_empty_than_item_history": 0.30243
+    },
+    {
+      "date": "2024-05-16",
+      "trips_made_pct": 25.0,
+      "empty_per_100_forecast": 21.96267,
+      "empty_per_100_item_history": 23.72523,
+      "empty_per_100_visiting_all": 32.694,
+      "fewer_empty_than_item_history": 1.76257
+    },
+    {
+      "date": "2024-05-16",
+      "trips_made_pct": 50.0,
+      "empty_per_100_forecast": 24.95467,
+      "empty_per_100_item_history": 26.0512,
+      "empty_per_100_visiting_all": 32.694,
+      "fewer_empty_than_item_history": 1.09653
+    },
+    {
+      "date": "2024-05-16",
+      "trips_made_pct": 75.0,
+      "empty_per_100_forecast": 27.44622,
+      "empty_per_100_item_history": 28.29721,
+      "empty_per_100_visiting_all": 32.694,
+      "fewer_empty_than_item_history": 0.85098
+    },
+    {
+      "date": "2024-05-17",
+      "trips_made_pct": 25.0,
+      "empty_per_100_forecast": 18.464,
+      "empty_per_100_item_history": 21.08734,
+      "empty_per_100_visiting_all": 28.03933,
+      "fewer_empty_than_item_history": 2.62334
+    },
+    {
+      "date": "2024-05-17",
+      "trips_made_pct": 50.0,
+      "empty_per_100_forecast": 20.924,
+      "empty_per_100_item_history": 22.75699,
+      "empty_per_100_visiting_all": 28.03933,
+      "fewer_empty_than_item_history": 1.83299
+    },
+    {
+      "date": "2024-05-17",
+      "trips_made_pct": 75.0,
+      "empty_per_100_forecast": 22.98489,
+      "empty_per_100_item_history": 24.19778,
+      "empty_per_100_visiting_all": 28.03933,
+      "fewer_empty_than_item_history": 1.21289
+    },
+    {
+      "date": "2024-05-18",
+      "trips_made_pct": 25.0,
+      "empty_per_100_forecast": 16.89333,
+      "empty_per_100_item_history": 19.04175,
+      "empty_per_100_visiting_all": 28.08867,
+      "fewer_empty_than_item_history": 2.14842
+    },
+    {
+      "date": "2024-05-18",
+      "trips_made_pct": 50.0,
+      "empty_per_100_forecast": 20.204,
+      "empty_per_100_item_history": 21.57196,
+      "empty_per_100_visiting_all": 28.08867,
+      "fewer_empty_than_item_history": 1.36796
+    },
+    {
+      "date": "2024-05-18",
+      "trips_made_pct": 75.0,
+      "empty_per_100_forecast": 22.83467,
+      "empty_per_100_item_history": 23.51488,
+      "empty_per_100_visiting_all": 28.08867,
+      "fewer_empty_than_item_history": 0.68021
+    },
+    {
+      "date": "2024-05-19",
+      "trips_made_pct": 25.0,
+      "empty_per_100_forecast": 18.952,
+      "empty_per_100_item_history": 20.15486,
+      "empty_per_100_visiting_all": 30.82067,
+      "fewer_empty_than_item_history": 1.20286
+    },
+    {
+      "date": "2024-05-19",
+      "trips_made_pct": 50.0,
+      "empty_per_100_forecast": 21.46133,
+      "empty_per_100_item_history": 22.98939,
+      "empty_per_100_visiting_all": 30.82067,
+      "fewer_empty_than_item_history": 1.52806
+    },
+    {
+      "date": "2024-05-19",
+      "trips_made_pct": 75.0,
+      "empty_per_100_forecast": 24.28089,
+      "empty_per_100_item_history": 25.71723,
+      "empty_per_100_visiting_all": 30.82067,
+      "fewer_empty_than_item_history": 1.43634
+    },
+    {
+      "date": "2024-05-20",
+      "trips_made_pct": 25.0,
+      "empty_per_100_forecast": 16.648,
+      "empty_per_100_item_history": 18.93703,
+      "empty_per_100_visiting_all": 30.022,
+      "fewer_empty_than_item_history": 2.28903
+    },
+    {
+      "date": "2024-05-20",
+      "trips_made_pct": 50.0,
+      "empty_per_100_forecast": 20.256,
+      "empty_per_100_item_history": 21.94562,
+      "empty_per_100_visiting_all": 30.022,
+      "fewer_empty_than_item_history": 1.68962
+    },
+    {
+      "date": "2024-05-20",
+      "trips_made_pct": 75.0,
+      "empty_per_100_forecast": 23.12267,
+      "empty_per_100_item_history": 24.53664,
+      "empty_per_100_visiting_all": 30.022,
+      "fewer_empty_than_item_history": 1.41398
+    },
+    {
+      "date": "2024-05-21",
+      "trips_made_pct": 25.0,
+      "empty_per_100_forecast": 24.392,
+      "empty_per_100_item_history": 25.81041,
+      "empty_per_100_visiting_all": 36.382,
+      "fewer_empty_than_item_history": 1.41841
+    },
+    {
+      "date": "2024-05-21",
+      "trips_made_pct": 50.0,
+      "empty_per_100_forecast": 26.752,
+      "empty_per_100_item_history": 29.05065,
+      "empty_per_100_visiting_all": 36.382,
+      "fewer_empty_than_item_history": 2.29865
+    },
+    {
+      "date": "2024-05-21",
+      "trips_made_pct": 75.0,
+      "empty_per_100_forecast": 30.568,
+      "empty_per_100_item_history": 31.69044,
+      "empty_per_100_visiting_all": 36.382,
+      "fewer_empty_than_item_history": 1.12244
+    }
+  ],
+  "by_hour": [
+    {
+      "hour": 7,
+      "predicted_pct": 94.3099,
+      "actual_pct": 96.46657
+    },
+    {
+      "hour": 8,
+      "predicted_pct": 93.58478,
+      "actual_pct": 95.86771
+    },
+    {
+      "hour": 9,
+      "predicted_pct": 91.99841,
+      "actual_pct": 94.60343
+    },
+    {
+      "hour": 10,
+      "predicted_pct": 89.61953,
+      "actual_pct": 92.82114
+    },
+    {
+      "hour": 11,
+      "predicted_pct": 86.61982,
+      "actual_pct": 90.49971
+    },
+    {
+      "hour": 12,
+      "predicted_pct": 84.09638,
+      "actual_pct": 88.38257
+    },
+    {
+      "hour": 13,
+      "predicted_pct": 82.4528,
+      "actual_pct": 86.74371
+    },
+    {
+      "hour": 14,
+      "predicted_pct": 81.40927,
+      "actual_pct": 85.54171
+    },
+    {
+      "hour": 15,
+      "predicted_pct": 79.62553,
+      "actual_pct": 83.91029
+    },
+    {
+      "hour": 16,
+      "predicted_pct": 75.68664,
+      "actual_pct": 80.18829
+    },
+    {
+      "hour": 17,
+      "predicted_pct": 70.32262,
+      "actual_pct": 75.19571
+    },
+    {
+      "hour": 18,
+      "predicted_pct": 65.98681,
+      "actual_pct": 71.13657
+    },
+    {
+      "hour": 19,
+      "predicted_pct": 63.06599,
+      "actual_pct": 68.45429
+    },
+    {
+      "hour": 20,
+      "predicted_pct": 60.62649,
+      "actual_pct": 66.11057
+    },
+    {
+      "hour": 21,
+      "predicted_pct": 58.22717,
+      "actual_pct": 63.87057
+    }
+  ],
+  "slices": {
+    "products in 10 stores or fewer": {
+      "in_stock_pct": 82.94501,
+      "brier": 0.12917,
+      "brier_time_only": 0.13238,
+      "brier_item_history": 0.12538,
+      "error_reduction_pct": 2.42384,
+      "error_reduction_vs_item_history_pct": -3.02547,
+      "log_loss": 0.41341,
+      "gap_points": -4.15554,
+      "evening_gap_points": -6.15536,
+      "calibration_error_points": 4.50463,
+      "high_share_pct": 36.41353,
+      "medium_share_pct": 55.73693,
+      "low_share_pct": 7.84954,
+      "high_in_stock_pct": 94.31987,
+      "medium_in_stock_pct": 79.504,
+      "low_in_stock_pct": 54.61121,
+      "evening_high_share_pct": 0.0,
+      "evening_high_in_stock_pct": null,
+      "evening_trip_gain_points": 7.96918
+    },
+    "products in more than 10 stores": {
+      "in_stock_pct": 82.64439,
+      "brier": 0.12566,
+      "brier_time_only": 0.13334,
+      "brier_item_history": 0.13138,
+      "error_reduction_pct": 5.76414,
+      "error_reduction_vs_item_history_pct": 4.35601,
+      "log_loss": 0.40071,
+      "gap_points": -4.14372,
+      "evening_gap_points": -5.31709,
+      "calibration_error_points": 4.33612,
+      "high_share_pct": 40.24367,
+      "medium_share_pct": 47.61705,
+      "low_share_pct": 12.13929,
+      "high_in_stock_pct": 94.86298,
+      "medium_in_stock_pct": 79.52325,
+      "low_in_stock_pct": 54.38062,
+      "evening_high_share_pct": 0.43972,
+      "evening_high_in_stock_pct": 92.80143,
+      "evening_trip_gain_points": 8.51608
+    },
+    "largest city": {
+      "in_stock_pct": 83.27834,
+      "brier": 0.12151,
+      "brier_time_only": 0.13077,
+      "brier_item_history": 0.1292,
+      "error_reduction_pct": 7.08157,
+      "error_reduction_vs_item_history_pct": 5.9536,
+      "log_loss": 0.39057,
+      "gap_points": -4.04453,
+      "evening_gap_points": -5.51473,
+      "calibration_error_points": 4.49389,
+      "high_share_pct": 41.44848,
+      "medium_share_pct": 48.05238,
+      "low_share_pct": 10.49914,
+      "high_in_stock_pct": 94.95815,
+      "medium_in_stock_pct": 79.86522,
+      "low_in_stock_pct": 52.78991,
+      "evening_high_share_pct": 0.64314,
+      "evening_high_in_stock_pct": 93.28744,
+      "evening_trip_gain_points": 8.65504
+    },
+    "other cities": {
+      "in_stock_pct": 81.98544,
+      "brier": 0.13029,
+      "brier_time_only": 0.13604,
+      "brier_item_history": 0.13336,
+      "error_reduction_pct": 4.22351,
+      "error_reduction_vs_item_history_pct": 2.30026,
+      "log_loss": 0.41227,
+      "gap_points": -4.25024,
+      "evening_gap_points": -5.15503,
+      "calibration_error_points": 4.25024,
+      "high_share_pct": 38.73496,
+      "medium_share_pct": 47.6255,
+      "low_share_pct": 13.63953,
+      "high_in_stock_pct": 94.72458,
+      "medium_in_stock_pct": 79.15376,
+      "low_in_stock_pct": 55.69492,
+      "evening_high_share_pct": 0.19706,
+      "evening_high_in_stock_pct": 91.10889,
+      "evening_trip_gain_points": 8.10522
+    }
+  },
+  "predictions_sha256": "ba2123eee5ed7844f78c54af9602d5f146ce1acf41b21a634080c37d8135cfe9"
+}

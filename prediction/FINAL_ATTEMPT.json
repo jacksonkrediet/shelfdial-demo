@@ -1,0 +1,7 @@
+{
+  "stage": "scored",
+  "started_utc": "2026-12-25T06:17:28+00:00",
+  "freeze_sha256": "ee17da7066adec95e48357295309f55714aeb0b0b32641222f27ee9b3ed6fdf8",
+  "predictions_sha256": "b7b99348c7749e9f037ec87aa1dd408bfb32ab27ec869929cb76b15b4e1dc548",
+  "report_sha256": "401e069206a84279e7da70b56c2a3d1922c07483e1508b203696b300bc792a19"
+}

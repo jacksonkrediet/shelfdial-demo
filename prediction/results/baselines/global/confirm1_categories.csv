@@ -1,0 +1,49 @@
+date,period,category,coverage_pct,forecast_pct,in_stock_pct,gap_points
+week,all hours,High,0.0,,,
+week,all hours,Medium,100.0,82.55688,80.04015,2.51672
+week,all hours,Low,0.0,,,
+week,evening,High,0.0,,,
+week,evening,Medium,100.0,82.55688,64.3681,18.18878
+week,evening,Low,0.0,,,
+2024-06-12,all hours,High,0.0,,,
+2024-06-12,all hours,Medium,100.0,82.55688,83.52493,-0.96806
+2024-06-12,all hours,Low,0.0,,,
+2024-06-12,evening,High,0.0,,,
+2024-06-12,evening,Medium,100.0,82.55688,69.71533,12.84154
+2024-06-12,evening,Low,0.0,,,
+2024-06-13,all hours,High,0.0,,,
+2024-06-13,all hours,Medium,100.0,82.55688,83.38987,-0.83299
+2024-06-13,all hours,Low,0.0,,,
+2024-06-13,evening,High,0.0,,,
+2024-06-13,evening,Medium,100.0,82.55688,69.57533,12.98154
+2024-06-13,evening,Low,0.0,,,
+2024-06-14,all hours,High,0.0,,,
+2024-06-14,all hours,Medium,100.0,82.55688,83.45053,-0.89366
+2024-06-14,all hours,Low,0.0,,,
+2024-06-14,evening,High,0.0,,,
+2024-06-14,evening,Medium,100.0,82.55688,70.89133,11.66554
+2024-06-14,evening,Low,0.0,,,
+2024-06-15,all hours,High,0.0,,,
+2024-06-15,all hours,Medium,100.0,82.55688,77.42707,5.12981
+2024-06-15,all hours,Low,0.0,,,
+2024-06-15,evening,High,0.0,,,
+2024-06-15,evening,Medium,100.0,82.55688,61.366,21.19088
+2024-06-15,evening,Low,0.0,,,
+2024-06-16,all hours,High,0.0,,,
+2024-06-16,all hours,Medium,100.0,82.55688,73.82707,8.72981
+2024-06-16,all hours,Low,0.0,,,
+2024-06-16,evening,High,0.0,,,
+2024-06-16,evening,Medium,100.0,82.55688,55.13933,27.41754
+2024-06-16,evening,Low,0.0,,,
+2024-06-17,all hours,High,0.0,,,
+2024-06-17,all hours,Medium,100.0,82.55688,78.85573,3.70114
+2024-06-17,all hours,Low,0.0,,,
+2024-06-17,evening,High,0.0,,,
+2024-06-17,evening,Medium,100.0,82.55688,60.60267,21.95421
+2024-06-17,evening,Low,0.0,,,
+2024-06-18,all hours,High,0.0,,,
+2024-06-18,all hours,Medium,100.0,82.55688,79.80587,2.75101
+2024-06-18,all hours,Low,0.0,,,
+2024-06-18,evening,High,0.0,,,
+2024-06-18,evening,Medium,100.0,82.55688,63.28667,19.27021
+2024-06-18,evening,Low,0.0,,,

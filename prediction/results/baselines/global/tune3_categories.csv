@@ -1,0 +1,49 @@
+date,period,category,coverage_pct,forecast_pct,in_stock_pct,gap_points
+week,all hours,High,0.0,,,
+week,all hours,Medium,100.0,80.60938,83.924,-3.31462
+week,all hours,Low,0.0,,,
+week,evening,High,0.0,,,
+week,evening,Medium,100.0,80.60938,70.64895,9.96043
+week,evening,Low,0.0,,,
+2024-05-29,all hours,High,0.0,,,
+2024-05-29,all hours,Medium,100.0,80.60938,83.55867,-2.94929
+2024-05-29,all hours,Low,0.0,,,
+2024-05-29,evening,High,0.0,,,
+2024-05-29,evening,Medium,100.0,80.60938,69.15533,11.45405
+2024-05-29,evening,Low,0.0,,,
+2024-05-30,all hours,High,0.0,,,
+2024-05-30,all hours,Medium,100.0,80.60938,86.0288,-5.41942
+2024-05-30,all hours,Low,0.0,,,
+2024-05-30,evening,High,0.0,,,
+2024-05-30,evening,Medium,100.0,80.60938,73.46267,7.14671
+2024-05-30,evening,Low,0.0,,,
+2024-05-31,all hours,High,0.0,,,
+2024-05-31,all hours,Medium,100.0,80.60938,84.8356,-4.22622
+2024-05-31,all hours,Low,0.0,,,
+2024-05-31,evening,High,0.0,,,
+2024-05-31,evening,Medium,100.0,80.60938,72.49733,8.11205
+2024-05-31,evening,Low,0.0,,,
+2024-06-01,all hours,High,0.0,,,
+2024-06-01,all hours,Medium,100.0,80.60938,85.62987,-5.02049
+2024-06-01,all hours,Low,0.0,,,
+2024-06-01,evening,High,0.0,,,
+2024-06-01,evening,Medium,100.0,80.60938,74.72,5.88938
+2024-06-01,evening,Low,0.0,,,
+2024-06-02,all hours,High,0.0,,,
+2024-06-02,all hours,Medium,100.0,80.60938,84.784,-4.17462
+2024-06-02,all hours,Low,0.0,,,
+2024-06-02,evening,High,0.0,,,
+2024-06-02,evening,Medium,100.0,80.60938,72.83333,7.77605
+2024-06-02,evening,Low,0.0,,,
+2024-06-03,all hours,High,0.0,,,
+2024-06-03,all hours,Medium,100.0,80.60938,85.07093,-4.46155
+2024-06-03,all hours,Low,0.0,,,
+2024-06-03,evening,High,0.0,,,
+2024-06-03,evening,Medium,100.0,80.60938,71.94267,8.66671
+2024-06-03,evening,Low,0.0,,,
+2024-06-04,all hours,High,0.0,,,
+2024-06-04,all hours,Medium,100.0,80.60938,77.56013,3.04925
+2024-06-04,all hours,Low,0.0,,,
+2024-06-04,evening,High,0.0,,,
+2024-06-04,evening,Medium,100.0,80.60938,59.93133,20.67805
+2024-06-04,evening,Low,0.0,,,
