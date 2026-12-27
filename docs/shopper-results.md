@@ -2,7 +2,7 @@
 
 December 2026. Nobody is named or quoted.
 
-**The target was not met.** It asked for at least 4 of 5 people to explain the forecast correctly. Three did, one couldn't be confirmed and one didn't understand it. The target was then waived as a launch requirement. It wasn't changed.
+**The target was not met.** It asked for at least 4 of 5 people to explain the forecast correctly. Three responses contained correct explanations, one couldn't be confirmed, and one participant didn't understand it, as reported by Jackson. The target was then waived as a launch requirement. It wasn't changed.
 
 | Who | What they did | Explained "77%" correctly? |
 |---|---|---|
