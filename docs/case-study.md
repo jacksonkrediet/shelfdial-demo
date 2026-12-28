@@ -12,7 +12,7 @@ I set out to turn a course concept into working software and to report honestly 
 
 ## 2. Where it began
 
-ShelfDial began as a project during my eCornell Product Management Certificate. Throughout the program, I developed a concept around a common retail problem: customers check whether something is in stock, make the trip, and arrive to find it unavailable. Rather than promising perfect inventory accuracy, I wanted to help shoppers make better decisions by communicating uncertainty.
+ShelfDial began as a project during my Cornell Product Management Certificate. Throughout the program, I developed a concept around a common retail problem: customers check whether something is in stock, make the trip, and arrive to find it unavailable. Rather than promising perfect inventory accuracy, I wanted to help shoppers make better decisions by communicating uncertainty.
 
 After completing the program, I wanted to take the project beyond coursework and demonstrate that I could turn a product concept into working software. Developing it independently also meant adapting to the data I could access. Public historical data allowed me to explore a different question: how likely is a product to be available when a customer arrives? That became the foundation of ShelfDial.
 

@@ -350,3 +350,42 @@ test('the page always checks for the loaf once it has loaded, even if it opened 
   // These stand-ins report no mouse, so nobody qualifies yet. The check must still be waiting.
   assert.deepEqual(pageEvents, [['load', 'loadLoaf']]);
 });
+
+test('the story page is linked, uses the approved wording and gives its links', () => {
+  const story = file('src/why-i-built-this.html');
+  const approved = `
+    WHY I BUILT THIS
+    By Jackson Krediet
+
+    It started with a class
+    During my Product Management Certificate from Cornell, I picked a problem most people know: a store says something is in stock, you drive over, and it isn't there.
+
+    When the program ended, I wanted to build, test and launch my concept. Could past data help predict whether something would still be there when you arrived?
+
+    The decisions behind it
+    - Real data before visuals. I paused the 3D bread to replace made-up numbers with real grocery records.
+    - Goals before testing. I approved five success criteria before authorizing the final forecast test. The forecast passed all five.
+    - Honest results. A simpler method did better on the examples shown here. I kept them, and the site says so.
+    - Clarity over complexity. I asked for a redesign that cut the proposed page from 439 words to 135.
+
+    How the idea evolved
+    I first pictured ShelfDial as its own product. None of the first four people I asked would use it on its own, and the two who tested it wanted it inside a store's app.
+
+    So I changed direction. ShelfDial became a working demo of what that could look like. It uses 2024 records from grocery delivery warehouses in China, not live inventory. A real version would need a retailer's data and more testing.
+
+    From concept to launch
+    I developed the concept, made the product decisions and directed the AI tools that wrote the code. I tested the site myself, and it launched on December 27, 2026.
+
+    That's how I approach product management: start with a real problem, test the idea, and change direction when the evidence calls for it.
+
+    My portfolio | Full case study | Code on GitHub | Data and credits
+  `;
+  const words = text => plain(text.replaceAll('&nbsp;', ' ')).replace(/’/g, "'").toLowerCase().match(/[a-z0-9']+/g).join(' ');
+  assert.equal(words(story.split('</header>')[1].split('</main>')[0]), words(approved));
+  assert.match(page, /<section class="origin">[^]*?<a href="why-i-built-this\.html">Why I built this<\/a>\s*<\/section>\s*<footer>/);
+  for (const link of ['./', 'how-we-tested-it.html#credits', 'https://jacksonkrediet.com',
+    'https://github.com/jacksonkrediet/shelfdial-demo',
+    'https://github.com/jacksonkrediet/shelfdial-demo/blob/main/docs/case-study.md']) {
+    assert.ok(story.includes(`href="${link}"`), link);
+  }
+});

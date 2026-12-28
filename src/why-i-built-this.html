@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why I built this — ShelfDial</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-16.png" sizes="16x16">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="why">
+    <header>
+      <img src="shelfdial-logo-color.svg" alt="ShelfDial">
+      <a href="./">Back to the forecast</a>
+    </header>
+    <section class="opening">
+      <h1>Why I built this</h1>
+      <p class="byline">By Jackson Krediet</p>
+      <h2>It started with a class</h2>
+      <p>During my Product Management Certificate from Cornell, I picked a problem most people know: a store says something is in stock, you drive over, and it isn’t there.</p>
+      <p>When the program ended, I wanted to build, test and launch my concept. Could past data help predict whether something would still be there when you arrived?</p>
+    </section>
+    <picture>
+      <source media="(max-width: 760px)" srcset="food/loaf-evening-phone-720.webp 720w, food/loaf-evening-phone-1080.webp 1080w" sizes="100vw">
+      <img src="food/loaf-evening-desktop-1280.webp" srcset="food/loaf-evening-desktop-1280.webp 1280w, food/loaf-evening-desktop-1920.webp 1920w" sizes="(max-width: 1600px) 62vw, 992px" alt="">
+    </picture>
+    <section class="choices">
+      <h2>The decisions behind it</h2>
+      <ul>
+        <li><strong>Real data before visuals.</strong> I paused the 3D bread to replace made-up numbers with real grocery records.</li>
+        <li><strong>Goals before testing.</strong> I approved five success criteria before authorizing the final forecast test. The forecast passed all five.</li>
+        <li><strong>Honest results.</strong> A simpler method did better on the examples shown here. I kept them, and the site says so.</li>
+        <li><strong>Clarity over complexity.</strong> I asked for a redesign that cut the proposed page from 439 words to 135.</li>
+      </ul>
+    </section>
+    <div class="story">
+      <section>
+        <h2>How the idea evolved</h2>
+        <p>I first pictured ShelfDial as its own product. None of the first four people I asked would use it on its own, and the two who tested it wanted it inside a store’s app.</p>
+        <p>So I changed direction. ShelfDial became a working demo of what that could look like. It uses 2024 records from grocery delivery warehouses in China, not live inventory. A real version would need a retailer’s data and more testing.</p>
+      </section>
+      <section>
+        <h2>From concept to launch</h2>
+        <p>I developed the concept, made the product decisions and directed the AI tools that wrote the code. I tested the site myself, and it launched on December 27,&nbsp;2026.</p>
+        <p>That’s how I approach product management: start with a real problem, test the idea, and change direction when the evidence calls for it.</p>
+      </section>
+    </div>
+    <footer>
+      <a href="https://jacksonkrediet.com">My portfolio</a>
+      <a href="https://github.com/jacksonkrediet/shelfdial-demo/blob/main/docs/case-study.md">Full case study</a>
+      <a href="https://github.com/jacksonkrediet/shelfdial-demo">Code on GitHub</a>
+      <a href="how-we-tested-it.html#credits">Data and credits</a>
+    </footer>
+  </main>
+  <script src="js/focus.js"></script>
+  <script>
+    if (history.length > 1 && (document.referrer === new URL('./', location.href).href ||
+        document.referrer === new URL('index.html', location.href).href)) {
+      document.querySelector('header a').onclick = event => {
+        event.preventDefault();
+        history.back();
+      };
+    }
+  </script>
+</body>
+</html>
